@@ -1,0 +1,48 @@
+{
+  "name": "classpulse-android-app",
+  "private": true,
+  "version": "1.0.0",
+  "type": "module",
+  "scripts": {
+    "dev": "vite",
+    "build": "tsc && vite build",
+    "test": "node --test tests/streak.test.ts tests/pairing.test.ts tests/study_buddy_sync.test.ts tests/shared_streak.test.ts tests/buddy_notifications.test.ts tests/unlink_privacy.test.ts tests/onboarding_home_card.test.ts tests/buddy_ai.test.ts tests/phases_3_4.test.ts tests/phase_5_files.test.ts tests/phase_6_ai.test.ts tests/bug_01_theory_lab.test.ts tests/bug_02_collision.test.ts tests/bug_03_skip_stepper.test.ts tests/bug_04_tasks_filter.test.ts tests/bug_05_ai_past_paper.test.ts tests/idb_store_recovery.test.ts tests/ai_service_dual_mode.test.ts tests/local_parser.test.ts tests/drive_sync.test.ts tests/auth_persistence.test.ts tests/free_time_engine.test.ts tests/timetable_card.test.ts tests/demo_data.test.ts",
+    "preview": "vite preview",
+    "server": "node server.js",
+    "cap:sync": "cap sync",
+    "cap:open:android": "cap open android"
+  },
+  "dependencies": {
+    "@capacitor/android": "^7.0.1",
+    "@capacitor/app": "^7.0.0",
+    "@capacitor/cli": "^7.0.1",
+    "@capacitor/core": "^7.0.1",
+    "@capacitor/filesystem": "^7.1.9",
+    "@capacitor/haptics": "^7.0.0",
+    "@capacitor/local-notifications": "^7.0.0",
+    "@capacitor/preferences": "^7.0.0",
+    "@capacitor/share": "^7.0.4",
+    "@capgo/capacitor-social-login": "^7.20.0",
+    "canvas-confetti": "^1.9.4",
+    "clsx": "^2.1.1",
+    "cors": "^2.8.6",
+    "dotenv": "^18.0.8",
+    "express": "^5.3.0",
+    "lucide-react": "^1.16.0",
+    "react": "^19.0.0",
+    "react-dom": "^19.0.0",
+    "tailwind-merge": "^3.0.2"
+  },
+  "devDependencies": {
+    "@types/canvas-confetti": "^1.9.0",
+    "@types/node": "^22.13.9",
+    "@types/react": "^19.0.10",
+    "@types/react-dom": "^19.0.4",
+    "@vitejs/plugin-react": "^4.3.4",
+    "autoprefixer": "^10.4.21",
+    "postcss": "^8.5.3",
+    "tailwindcss": "^3.4.17",
+    "typescript": "^5.8.2",
+    "vite": "^6.2.1"
+  }
+}

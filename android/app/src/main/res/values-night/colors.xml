@@ -1,0 +1,12 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <!-- Widget Dark Mode Palette -->
+    <color name="widget_bg">#171F35</color>
+    <color name="widget_surface">#212B47</color>
+    <color name="widget_text_primary">#EEF1FA</color>
+    <color name="widget_text_muted">#8E9CB8</color>
+    <color name="widget_border">#2E3A59</color>
+    <color name="widget_tag_lab_bg">#33F5A524</color>
+    <color name="widget_tag_theory_bg">#333B5BFF</color>
+    <color name="widget_badge_live_bg">#33EF4444</color>
+</resources>

@@ -1,0 +1,44 @@
+# Dependencies
+node_modules/
+.pnp
+.pnp.js
+
+# Production build artifacts
+dist/
+build/
+android/app/build/
+android/.gradle/
+android/captures/
+
+# Environment and sensitive keys
+.env
+.env.*
+*.env*
+!.env.example
+supabase/.temp/
+*.keystore
+*.jks
+release.keystore
+edutrack-release.keystore
+keystore.properties
+google-services.json
+local.properties
+android/local.properties
+
+# Android build outputs and APK/AAB binaries
+android/build/
+android/capacitor-cordova-android-plugins/build/
+*.apk
+*.aab
+
+# IDE and OS
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/
+*.iml
+*.log
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+.env

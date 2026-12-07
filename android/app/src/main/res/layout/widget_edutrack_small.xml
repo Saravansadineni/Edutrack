@@ -1,0 +1,156 @@
+<?xml version="1.0" encoding="utf-8"?>
+<RelativeLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    android:id="@+id/widget_root"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:background="@drawable/widget_bg_rounded"
+    android:padding="12dp">
+
+    <!-- Top Row: Mortarboard Icon + Countdown / Live Badge -->
+    <RelativeLayout
+        android:id="@+id/ll_top_row"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content">
+
+        <ImageView
+            android:id="@+id/iv_icon"
+            android:layout_width="16dp"
+            android:layout_height="16dp"
+            android:layout_alignParentStart="true"
+            android:layout_centerVertical="true"
+            android:src="@drawable/ic_edutrack_mortarboard"
+            android:contentDescription="Edutrack" />
+
+        <!-- Status Badge (e.g. "Now · 40m left" or "in 25 min") -->
+        <TextView
+            android:id="@+id/tv_countdown_badge"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:layout_alignParentEnd="true"
+            android:layout_centerVertical="true"
+            android:background="@drawable/badge_now_bg"
+            android:paddingStart="6dp"
+            android:paddingEnd="6dp"
+            android:paddingTop="2dp"
+            android:paddingBottom="2dp"
+            android:text="in 25 min"
+            android:textSize="10sp"
+            android:textStyle="bold"
+            android:textColor="@color/widget_cobalt_blue" />
+    </RelativeLayout>
+
+    <!-- Main Content Section -->
+    <LinearLayout
+        android:id="@+id/ll_class_content"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:layout_below="@id/ll_top_row"
+        android:layout_marginTop="8dp"
+        android:orientation="vertical">
+
+        <!-- Subject row with attendance status dot -->
+        <LinearLayout
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:orientation="horizontal"
+            android:gravity="center_vertical">
+
+            <ImageView
+                android:id="@+id/iv_attendance_dot"
+                android:layout_width="8dp"
+                android:layout_height="8dp"
+                android:layout_marginEnd="6dp"
+                android:src="@drawable/dot_green"
+                android:contentDescription="Attendance Status" />
+
+            <TextView
+                android:id="@+id/tv_class_name"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:text="Data Structures"
+                android:textSize="16sp"
+                android:textStyle="bold"
+                android:maxLines="1"
+                android:ellipsize="end"
+                android:textColor="@color/widget_text_primary" />
+        </LinearLayout>
+
+        <!-- Time Range -->
+        <TextView
+            android:id="@+id/tv_class_time"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="3dp"
+            android:text="10:00–10:50"
+            android:textSize="12sp"
+            android:textStyle="bold"
+            android:textColor="@color/widget_text_primary" />
+
+        <!-- Room Details -->
+        <TextView
+            android:id="@+id/tv_class_room"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="1dp"
+            android:text="Room C-201"
+            android:textSize="11sp"
+            android:textColor="@color/widget_text_muted" />
+
+        <!-- Countdown / Status Subtitle (e.g. "Starts in 20 min" or "Now · 45m left") -->
+        <TextView
+            android:id="@+id/tv_countdown_subtitle"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="2dp"
+            android:text="Starts in 20 min"
+            android:textSize="11sp"
+            android:textStyle="bold"
+            android:textColor="@color/widget_cobalt_blue" />
+
+        <!-- Class Type Tag (Theory / Lab) -->
+        <TextView
+            android:id="@+id/tv_class_type"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="4dp"
+            android:background="@drawable/tag_theory_bg"
+            android:paddingStart="6dp"
+            android:paddingEnd="6dp"
+            android:paddingTop="2dp"
+            android:paddingBottom="2dp"
+            android:text="THEORY"
+            android:textSize="9sp"
+            android:textStyle="bold"
+            android:textColor="@color/widget_cobalt_blue" />
+    </LinearLayout>
+
+    <!-- Empty State View (Visible when no classes remain) -->
+    <LinearLayout
+        android:id="@+id/ll_empty_state"
+        android:layout_width="match_parent"
+        android:layout_height="match_parent"
+        android:layout_below="@id/ll_top_row"
+        android:orientation="vertical"
+        android:gravity="center"
+        android:visibility="gone">
+
+        <TextView
+            android:id="@+id/tv_empty_title"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="All Done Today"
+            android:textSize="14sp"
+            android:textStyle="bold"
+            android:textColor="@color/widget_text_primary" />
+
+        <TextView
+            android:id="@+id/tv_empty_subtitle"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="3dp"
+            android:text="Next: Mon 08:30"
+            android:textSize="11sp"
+            android:textColor="@color/widget_text_muted" />
+    </LinearLayout>
+
+</RelativeLayout>

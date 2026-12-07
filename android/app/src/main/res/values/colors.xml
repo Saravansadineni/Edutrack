@@ -1,0 +1,21 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <color name="colorPrimary">#3B5BFF</color>
+    <color name="colorPrimaryDark">#2743D4</color>
+    <color name="colorAccent">#3B5BFF</color>
+
+    <!-- Widget Light Mode Palette -->
+    <color name="widget_cobalt_blue">#3B5BFF</color>
+    <color name="widget_navy_text">#14213D</color>
+    <color name="widget_amber_warning">#F5A524</color>
+    <color name="widget_green_safe">#22C55E</color>
+    <color name="widget_red_danger">#EF4444</color>
+    <color name="widget_bg">#FFFFFF</color>
+    <color name="widget_surface">#F1F4F9</color>
+    <color name="widget_text_primary">#14213D</color>
+    <color name="widget_text_muted">#5A667D</color>
+    <color name="widget_border">#E2E8F0</color>
+    <color name="widget_tag_lab_bg">#26E08A00</color>
+    <color name="widget_tag_theory_bg">#263B5BFF</color>
+    <color name="widget_badge_live_bg">#26EF4444</color>
+</resources>
