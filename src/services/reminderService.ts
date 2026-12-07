@@ -87,14 +87,10 @@ export async function syncDeadlineReminders(
       .map(examToItem)
       .filter((x): x is DeadlineItem => x !== null);
 
-    const result = await ReminderBridge.scheduleDeadlineReminders({
+    await ReminderBridge.scheduleDeadlineReminders({
       assignments: assignmentItems,
       exams: examItems,
     });
-
-    console.log(
-      `[EduTrack Reminders] Scheduled ${result.scheduled} deadline reminder(s) via native AlarmManager.`
-    );
   } catch (err) {
     console.warn('[EduTrack Reminders] Could not schedule native reminders:', err);
   }

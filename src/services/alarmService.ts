@@ -123,9 +123,6 @@ export async function scheduleClassAlarms(
       await LocalNotifications.schedule({
         notifications: notificationsToSchedule,
       });
-      console.log(
-        `[EduTrack Alarms] Successfully scheduled ${notificationsToSchedule.length} native class alarms.`
-      );
     }
   } catch (err) {
     console.warn('[EduTrack Alarms] Error scheduling notifications:', err);
@@ -188,7 +185,6 @@ export async function scheduleTaskAlarms(
 
     if (notificationsToSchedule.length > 0) {
       await LocalNotifications.schedule({ notifications: notificationsToSchedule });
-      console.log(`[EduTrack Alarms] Scheduled ${notificationsToSchedule.length} assignment reminders.`);
     }
   } catch (err) {
     console.warn('[EduTrack Alarms] Error scheduling task notifications:', err);
@@ -250,7 +246,6 @@ export async function scheduleExamAlarms(
 
     if (notificationsToSchedule.length > 0) {
       await LocalNotifications.schedule({ notifications: notificationsToSchedule });
-      console.log(`[EduTrack Alarms] Scheduled ${notificationsToSchedule.length} exam reminders.`);
     }
   } catch (err) {
     console.warn('[EduTrack Alarms] Error scheduling exam notifications:', err);

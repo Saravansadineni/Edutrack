@@ -21,9 +21,13 @@ supabase/.temp/
 release.keystore
 edutrack-release.keystore
 keystore.properties
+key.properties
+android/key.properties
 google-services.json
 local.properties
 android/local.properties
+*.db
+*.sqlite
 
 # Android build outputs and APK/AAB binaries
 android/build/
